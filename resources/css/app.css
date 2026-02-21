@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* Tambahkan warna custom di sini */
+    --color-dark-bg: #0a0a0a;
+    --color-card-bg: #161616;
+    --color-accent-blue: #3b82f6;
+}
+
+/* Base style untuk body agar langsung hitam */
+@layer base {
+    body {
+        @apply bg-dark-bg text-white antialiased;
+    }
+}
